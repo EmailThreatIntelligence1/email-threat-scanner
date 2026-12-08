@@ -1,0 +1,21 @@
+email,label
+"Congratulations! You won a free prize. Click here to claim your reward.",phishing
+"Urgent! Verify your bank account immediately to avoid suspension.",phishing
+"Your account has been suspended. Update your password now.",phishing
+"Click this link to claim your lottery winnings.",phishing
+"Your bank details need verification. Submit them immediately.",phishing
+"Dear customer, your account security requires immediate attention.",phishing
+"Please confirm your password to unlock your account.",phishing
+"You have won a cash reward. Claim it now.",phishing
+"Your package delivery failed. Click here to reschedule.",phishing
+"Urgent action required. Your account will be blocked.",phishing
+"Dear student, your examination timetable is attached.",legitimate
+"Your electricity bill is ready for payment.",legitimate
+"Hello, please find the meeting notes attached.",legitimate
+"Your order has been shipped and will arrive tomorrow.",legitimate
+"Thank you for attending today's class.",legitimate
+"Your monthly bank statement is available.",legitimate
+"Please submit your project report before Friday.",legitimate
+"Your appointment is confirmed for Monday.",legitimate
+"Welcome to our college annual day celebration.",legitimate
+"Your payment was successfully received. Thank you.",legitimate
